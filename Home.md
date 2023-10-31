@@ -10,4 +10,6 @@
 |  |  |
 | 4 | Erfan Mozaffariahrar, Fabrice Theoleyre and Michael Menth. "A Survey of Wi-Fi 6: Technologies, Advances, and Challenges," _MDPI_, 14 October 2022, https://www.mdpi.com/1999-5903/14/10/293. |
 |  |  |
-| 5 | F. Meneghello, M. Calore, D. Zucchetto, M. Polese and A. Zanella, "IoT: Internet of Threats? A Survey of Practical Security Vulnerabilities in Real IoT Devices," in IEEE Internet of Things Journal, vol. 6, no. 5, pp. 8182-8201, Oct. 2019, https://ieeexplore.ieee.org/abstract/document/8796409. |
+| 5 | F. Meneghello, M. Calore, D. Zucchetto, M. Polese and A. Zanella, "IoT: Internet of Threats? A Survey of Practical Security Vulnerabilities in Real IoT Devices," in IEEE Internet of Things Journal, vol. 6, no. 5, pp. 8182-8201, Oct. 2019, https://research-ebsco-com.cobalt.champlain.edu/c/uomcmi/details/3bccrlthdb?q=IoT%20Devices. |
+|  |  |
+| 6 | https://ez01.skillport.com/skillportfe/assetSummaryPage.action?assetid=RW$120085:_ss_book:158695#summary/BOOKS/RW$120085:_ss_book:158695
