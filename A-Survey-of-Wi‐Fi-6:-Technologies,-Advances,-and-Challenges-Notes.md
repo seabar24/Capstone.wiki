@@ -12,6 +12,9 @@
 
 OpenWrt Linux OS:
 [OpenWrt](https://openwrt.org)
+- Used to Manage Network Devices such as APs
+- Can be installed on File System and tweak vendors default configuration
 
 ath11k Linux Driver:
 [ath11k](https://wireless.wiki.kernel.org/en/users/drivers/ath11k)
+- Opensource software to tune some specific wifi configurations that base OpenWrt cannot tweak.
