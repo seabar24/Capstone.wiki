@@ -13,3 +13,5 @@
 | 5 | F. Meneghello, M. Calore, D. Zucchetto, M. Polese and A. Zanella, "IoT: Internet of Threats? A Survey of Practical Security Vulnerabilities in Real IoT Devices," in IEEE Internet of Things Journal, vol. 6, no. 5, pp. 8182-8201, Oct. 2019, https://research-ebsco-com.cobalt.champlain.edu/c/uomcmi/details/3bccrlthdb?q=IoT%20Devices. |
 |  |  |
 | 6 | https://ez01.skillport.com/skillportfe/assetSummaryPage.action?assetid=RW$120085:_ss_book:158695#summary/BOOKS/RW$120085:_ss_book:158695
+|  |  |
+| 7 | https://arstechnica.com/information-technology/2019/04/serious-flaws-leave-wpa3-vulnerable-to-hacks-that-steal-wi-fi-passwords/ |
