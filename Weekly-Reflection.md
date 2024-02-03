@@ -10,6 +10,15 @@
 > - Thoughts/ideas that may impact the next week of work on your Capstone
 
 ## Week 2
+Summary: This week's tasks that got completed were: meeting with Joe Eastman and purchasing the hardware. Once the hardware is in, the project can get into motion.
+
+Issues: none
+
+Skills Acquired: none
+
+Thoughts for Next Week: Go into next week and get setup with the hardware.
+
+## Week 3
 Summary:
 
 Issues:
@@ -17,5 +26,3 @@ Issues:
 Skills Acquired:
 
 Thoughts for Next Week:
-
-## Week 3
