@@ -26,3 +26,12 @@ Issues: One issue that arose while setting up the hardware was the Wifi 6 AP not
 Skills Acquired: Setting up and configuring Ubiquiti Access Points to run with the Internal Leahy Network.
 
 Thoughts for Next Week: Gotta go in and fix some issues with the second Access Point, will also have to see about getting a third one. But if the Wifi 6 AP doesn't work, there may be other problems to come with having other Access Points.
+
+## Week 4
+Summary: As stated in last weeks reflection, I had some issues with the Wifi 6 Access Point not "adopting" to the Ubiquiti server I had set up. I was not able to resolve this issue and may need further help in this matter. On the bright side, I was able to setup the Wifi 5 Access Point perfectly and was able to connect my iPhone via the Wifi Settings. 
+
+Issues: The issue seems to be something with it being a part of a previous network. The issue is that I've exhausted the ways the Ubiquiti guides have explained to fix this issue. Physically trying to factory reset it still has the issue of not being able to adopt. Trying to SSH into it with root, my credentials, and ubnt (which was the guides answer for SSH Access) did not yield anything. During my research, I saw that this was a common issue with U6-Pros and trying to adopt them. It may have something to do with an ACL or certain port that is closed. If this is the case, I would need to ask for access from the networking team to help with this as that would be out of my control. 
+
+Skills Acquired: Creating Wifi network from Ubiquiti AP
+
+Thoughts for Next Week: Will have to ask Joe Eastman his thoughts on this as well as possibly get the Leahy Center team to help me out with this. Will keep looking further into other solutions for this.
