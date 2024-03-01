@@ -35,3 +35,44 @@ Issues: The issue seems to be something with it being a part of a previous netwo
 Skills Acquired: Creating Wifi network from Ubiquiti AP
 
 Thoughts for Next Week: Will have to ask Joe Eastman his thoughts on this as well as possibly get the Leahy Center team to help me out with this. Will keep looking further into other solutions for this.
+
+# Sprint 2
+> A weekly reflection for capstone that covers:
+
+> - Summary of accomplishments, tasks worked on, tasks completed
+
+> - Issues encountered and how you addressed them
+
+> - Skills acquired or strengthened and lessons learned
+
+> - Thoughts/ideas that may impact the next week of work on your Capstone
+
+## Week 2
+
+Summary:
+
+Issues:
+
+Skills Acquired:
+
+Thoughts for Next Week:
+
+## Week 3
+
+Summary:
+
+Issues:
+
+Skills Acquired:
+
+Thoughts for Next Week:
+
+## Week 4
+
+Summary:
+
+Issues:
+
+Skills Acquired:
+
+Thoughts for Next Week:
