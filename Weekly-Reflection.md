@@ -47,7 +47,7 @@ Thoughts for Next Week: Will have to ask Joe Eastman his thoughts on this as wel
 
 > - Thoughts/ideas that may impact the next week of work on your Capstone
 
-## Week 2
+## Week 5
 
 Summary:
 
@@ -57,7 +57,7 @@ Skills Acquired:
 
 Thoughts for Next Week:
 
-## Week 3
+## Week 6
 
 Summary:
 
@@ -67,7 +67,89 @@ Skills Acquired:
 
 Thoughts for Next Week:
 
-## Week 4
+## Week 7
+
+Summary:
+
+Issues:
+
+Skills Acquired:
+
+Thoughts for Next Week:
+
+# Sprint 3
+> A weekly reflection for capstone that covers:
+
+> - Summary of accomplishments, tasks worked on, tasks completed
+
+> - Issues encountered and how you addressed them
+
+> - Skills acquired or strengthened and lessons learned
+
+> - Thoughts/ideas that may impact the next week of work on your Capstone
+
+## Week 8
+
+Summary:
+
+Issues:
+
+Skills Acquired:
+
+Thoughts for Next Week:
+
+## Week 9
+
+Summary:
+
+Issues:
+
+Skills Acquired:
+
+Thoughts for Next Week:
+
+## Week 10
+
+Summary:
+
+Issues:
+
+Skills Acquired:
+
+Thoughts for Next Week:
+
+# Sprint 4
+> A weekly reflection for capstone that covers:
+
+> - Summary of accomplishments, tasks worked on, tasks completed
+
+> - Issues encountered and how you addressed them
+
+> - Skills acquired or strengthened and lessons learned
+
+> - Thoughts/ideas that may impact the next week of work on your Capstone
+
+## Week 11
+
+Summary:
+
+Issues:
+
+Skills Acquired:
+
+Thoughts for Next Week:
+
+## Week 12
+
+Summary:
+
+Issues:
+
+Skills Acquired:
+
+Thoughts for Next Week:
+
+## Week 13
 
 Summary:
 
