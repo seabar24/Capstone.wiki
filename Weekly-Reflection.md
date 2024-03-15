@@ -90,7 +90,7 @@ Thoughts for Next Week: Get into tweaking these settings,
 
 ## Week 8
 
-Summary: Was not able to accomplish as much as I wanted to this week due to it being right before leaving for Spring Break. Started research into hacking for WPA3 encryption and using OpenWrt to tweak settings for APs. Also talked with Katheryn Wright about blog post to use for final deliverable, it's called Medium` and I will be starting to document my findings there soon.
+Summary: Was not able to accomplish as much as I wanted to this week due to it being right before leaving for Spring Break. Started research into hacking for WPA3 encryption and using OpenWrt to tweak settings for APs. Also talked with Katheryn Wright about blog post to use for final deliverable, it's called `Medium` and I will be starting to document my findings there soon.
 
 Issues: N/A
 
