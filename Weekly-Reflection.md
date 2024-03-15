@@ -49,33 +49,33 @@ Thoughts for Next Week: Will have to ask Joe Eastman his thoughts on this as wel
 
 ## Week 5
 
-Summary:
+Summary: Wifi 6 (U6-Pro) AP was able to adopt successfully. Trying to troubleshoot into issues of why it was not adopting and making sure that the connections to the AP are actually Wifi 6 and not rolling back to Wifi 5. 
 
-Issues:
+Issues: Making sure that my AP stayed adopted and that the frequency given was actually 802.11ax and not rolled back.
 
-Skills Acquired:
+Skills Acquired: None
 
-Thoughts for Next Week:
+Thoughts for Next Week: Understanding the difference between the different connections of Wifi 5 and 6. Making sure each AP is consistently giving the correct frequency. 
 
 ## Week 6
 
-Summary:
+Summary: Confirmed that the Wifi 6 AP is giving off the correct frequency (can confirm from settings when connected to 802.11ax and 802.11ac). Also downloaded the tool `iperf` for documenting download/upload speeds when connected to the different versions. Began baseline for devices connected to different versions of Wifi and different connections to AP (i.e. when One device or multiple devices are connected).
 
-Issues:
+Issues: Had some issues between the two devices I used for the test (my iPhone and my laptop connection) with sometimes connection iPhone completely stopping and turning Poor within Unifi Network Controller.
 
-Skills Acquired:
+Skills Acquired: Learned iperf commands for running a server and client connections. 
 
-Thoughts for Next Week:
+Thoughts for Next Week: Gonna try to see if I can get Wifi 5 speed tests as well as finish 2 devices connected for baseline of Wifi 6.
 
 ## Week 7
 
-Summary:
+Summary: Completed baseline tests for Wifi 6 and Wifi 5  when connected to only iPhone, Laptop, and when connected to both. Resolved some pre-existing issues with 802.11ax not giving correct frequency to devices connected. Also added new directories for baseline recordings and uploaded to github. 
 
-Issues:
+Issues: Had issues yesterday with Wifi 6 AP not sending out 802.11ax protocol. Seems to have resolved itself as it currently is giving out that frequency. If the laptop is connected via Ethernet cable and tries to also connect via Wifi to AP, it will revert to 802.11ac instead of 802.11ax due to being connected to Router that is Wifi 5. If the laptop is connected directly to the AP via Wifi, then it’ll be 802.11ax.
 
-Skills Acquired:
+Skills Acquired: Understanding rollback of AP when connected to router vs. ethernet connection.
 
-Thoughts for Next Week:
+Thoughts for Next Week: Get into tweaking these settings, 
 
 # Sprint 3
 > A weekly reflection for capstone that covers:
@@ -90,13 +90,13 @@ Thoughts for Next Week:
 
 ## Week 8
 
-Summary:
+Summary: Was not able to accomplish as much as I wanted to this week due to it being right before leaving for Spring Break. Started research into hacking for WPA3 encryption and using OpenWrt to tweak settings for APs. Also talked with Katheryn Wright about blog post to use for final deliverable, it's called Medium` and I will be starting to document my findings there soon.
 
-Issues:
+Issues: N/A
 
-Skills Acquired:
+Skills Acquired: N/A
 
-Thoughts for Next Week:
+Thoughts for Next Week: Continue to research into hacking/tweaking settings. Purchase IoT devices needed for baseline/tweaking. Start preparing for remaining Sprints.
 
 ## Week 9
 
