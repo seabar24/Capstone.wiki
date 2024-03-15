@@ -17,3 +17,5 @@
 | 7 | https://arstechnica.com/information-technology/2019/04/serious-flaws-leave-wpa3-vulnerable-to-hacks-that-steal-wi-fi-passwords/ |
 |  |  |
 | 8 | Great reference for WPA3 Hacking - https://www.youtube.com/watch?v=44I1wfgGT80 |
+| | |
+| 9 | Another reference for password cracking using Hashcat/JtR and Alfa Network adapter to monitor networks - https://github.com/morrownr/USB-WiFi/issues/275#issuecomment-1584042430 |
