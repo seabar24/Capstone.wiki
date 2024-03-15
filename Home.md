@@ -15,3 +15,5 @@
 | 6 | https://ez01.skillport.com/skillportfe/assetSummaryPage.action?assetid=RW$120085:_ss_book:158695#summary/BOOKS/RW$120085:_ss_book:158695
 |  |  |
 | 7 | https://arstechnica.com/information-technology/2019/04/serious-flaws-leave-wpa3-vulnerable-to-hacks-that-steal-wi-fi-passwords/ |
+|  |  |
+| 8 | Great reference for WPA3 Hacking - https://www.youtube.com/watch?v=44I1wfgGT80 |
