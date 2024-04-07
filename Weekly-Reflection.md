@@ -12,9 +12,9 @@
 ## Week 2
 Summary: This week's tasks that got completed were: meeting with Joe Eastman and purchasing the hardware. Once the hardware is in, the project can get into motion. The meeting with Joe consisted of catching up about the project and where to go from here. Joe suggested this sprint to have the hardware in and setup for the demo in week 3; as well as "prettying up" the Github page with other automated tasks for the next couple of sprints.
 
-Issues: none
+Issues: N/A
 
-Skills Acquired: none
+Skills Acquired: N/A
 
 Thoughts for Next Week: Go into next week and get setup with the hardware.
 
@@ -53,7 +53,7 @@ Summary: Wifi 6 (U6-Pro) AP was able to adopt successfully. Trying to troublesho
 
 Issues: Making sure that my AP stayed adopted and that the frequency given was actually 802.11ax and not rolled back.
 
-Skills Acquired: None
+Skills Acquired: N/A
 
 Thoughts for Next Week: Understanding the difference between the different connections of Wifi 5 and 6. Making sure each AP is consistently giving the correct frequency. 
 
@@ -100,23 +100,25 @@ Thoughts for Next Week: Continue to research into hacking/tweaking settings. Pur
 
 ## Week 9
 
-Summary:
+Summary: Not much happened over the course of week 9. Spring Break occurred and I was able to finalize the Wifi hacking part of the Capstone Project. It will be a De-authentication Attack using Aircrack, which is a Kali Linux tool that will monitor the traffic on a Wifi network and can send Deauth Packets to a target, essentially "kicking" them off the network. This will require a Wifi USB Adapter that will be connected to my Laptop and ergo the Kali Box, which I had shipped and can now test with. I also tested TCP Dump, which is similar to Wireshark, but ONLY captures TCP/UDP traffic on a network.
 
-Issues:
+Issues: The main issue that occurred over this week was not being able to get the monitoring to work with the Wifi Interface to monitor traffic on the network.
 
-Skills Acquired:
+Skills Acquired: Kali Linux Aircrack and TCP Dump.
 
-Thoughts for Next Week:
+Thoughts for Next Week: Will hopefully get the Hacking to work next week, though a family emergence occurred so I am unsure what I will be able to get done.
 
 ## Week 10
 
-Summary:
+Summary: Was able to get less done, the family emergency really took over my focus and time. And unfortunately a lot of issues occurred. First of all, I was not successful with my Wifi Hacking. Second was issues with Wifi 4 AP, it was not able to turn on/adopt to the network controller. And finally, I was not able to secure more IoT Devices by the end of this Sprint for Baseline, nor get into OpenWrt like I thought I was going into it. A lot of stuff is going to be pushed back to Sprint 4 unfortunately. 
 
-Issues:
+Issues: I troubleshot that for about 6 hours and could not find any solutions as to why when I start the airmon-ng on wlan0, it doesn't create the monitoring interface to view the network. Anytime I tried it, it would just disconnect from the Wifi network and would have trouble reconnecting. This was due to the Network Manager detecting something was up, but anytime I would try to kill it, the entire network would go down and I wouldn't be able to continue with the Hack.
 
-Skills Acquired:
+My second issue was with the Wifi 4 AP. This was due to the place I got it from not shipping a PoE Injector with it. I assumed that the PoE Injector I was using with my Wifi 5/6 AP would suffice, but it was too powerful for the Wifi 4 AP. I realized that the Wifi 4 AP needed 24Vs while the PoE Injector I had gave 50-60Vs. This caused it to not power on. My options now are to either ship back the Wifi 4 AP and get a new one from Unifi, or order a 24V PoE Injector. Both have their pros and cons, and I will make my decision in the coming days.
 
-Thoughts for Next Week:
+Skills Acquired: N/A
+
+Thoughts for Next Week: Try and get Baseline and OpenWrt work done for Week 11 of Sprint 4. And then work on Hacking later on in Sprint 12/13. Will have to push to really get a lot done with little time left.
 
 # Sprint 4
 > A weekly reflection for capstone that covers:
@@ -131,13 +133,13 @@ Thoughts for Next Week:
 
 ## Week 11
 
-Summary:
+Summary: Was finally able to get Aircrack to work! As well as getting the right PoE Injector for the Wifi 4 AP and it was able to successfully adopt to the network controller. The fix was for the Aircrack was to set my VMWare Workstation from NAT to Bridged and have my Laptop connected to the Wifi. From there, I could kill the Network Manager, start airmon-ng on wlan0, focus in on my Wifi connection, and send Deauth packets to devices on the network.
 
-Issues:
+Issues: N/A
 
-Skills Acquired:
+Skills Acquired: Aircrack and correct voltage readings.
 
-Thoughts for Next Week:
+Thoughts for Next Week: Going to move from Hacking to OpenWrt and try tweaking/overclocking the Wifi Settings. Will also baseline Wifi 4 AP now that it is working and get other IoT Devices to baseline.
 
 ## Week 12
 
