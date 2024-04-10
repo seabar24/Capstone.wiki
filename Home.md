@@ -21,3 +21,5 @@
 | 9 | Another reference for password cracking using Hashcat/JtR and Alfa Network adapter to monitor networks - https://github.com/morrownr/USB-WiFi/issues/275#issuecomment-1584042430 |
 |  |  |
 | 10 | Deauthentication hacking for WPA2 - https://sudorealm.com/blog/deauthentication-attack-using-kali-linux#the-art-of-deauthing |
+|  |  |
+| 11 | Downgrading WPA3 Attack - http://www.netprojnetworks.com/wpa3-downgrade-attack/ |
