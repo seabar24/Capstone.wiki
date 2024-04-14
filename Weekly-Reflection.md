@@ -143,13 +143,13 @@ Thoughts for Next Week: Going to move from Hacking to OpenWrt and try tweaking/o
 
 ## Week 12
 
-Summary:
+Summary: This week involved a little bit of everything from Wifi Hacking on WPA2 and WPA3, Baselined Wifi 4 and set up other IoT Devices for Baseline, and researched into OpenWrt. There's updates on Kanban and [Capstone Stuff](https://github.com/seabar24/Capstone/tree/Home/Capstone%20Stuff) with each update described previously. 
 
-Issues:
+Issues: One of the IoT Devices was discontinued so I was luckily able to find some others to use, but it was a little bit of downer due to the IoT Device being really cool. Another issue was with OpenWrt and trying to optimize it for Wifi 6. OpenWrt install doesn't seem like it's going to be too much trouble, it involves a SysUgrade download from there site, SSHing or SCPing into the Access Points with the file, running it, and then trying to Access the Access Points again which will take you to the OpenWrt Site. Wifi 4 and 5 Access Points have SysUpgrades, but the U6 Pro or Wifi 6 Access point is not supported by OpenWrt. I will research into finding an alternative solution for Wifi 6 specifically and continue with Wifi 4 and 5.
 
-Skills Acquired:
+Skills Acquired: SSH Access to Access Point, IoT to Wifi Connection, getting network capture of De-authentication Attacks.
 
-Thoughts for Next Week:
+Thoughts for Next Week: Continue with OpenWrt installation and optimizing Access Points, Baseline remaining IoT Devices, finish up Wifi Hacking with Downgrade of WPA3 Attack and record it. Finally, research alternative solution for Wifi 6 Tweaking.
 
 ## Week 13
 
