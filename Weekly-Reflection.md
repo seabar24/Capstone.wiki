@@ -161,6 +161,6 @@ Another issue is that while already stated that I could not get OpenWrt working 
 
 Skills Acquired: Exploitation research/methods into IoT Devices. OpenWrt installation and setup. 
 
-Thoughts for Next Week: Going to focus this last week before presentation on finishing OpenWrt and Downgrade Attack for WPA3 as I think those are achievable. Though IoT baselining/tweaking may take a back seat. I will also need live recordings of: Deauth Attack and WPA3 Downgrade Attack. 
+Thoughts for Next Week: Going to focus this last week before presentation on finishing OpenWrt and Downgrade Attack for WPA3 as I think those are achievable. Though IoT baselining/tweaking may take a back seat. I will also need live recordings of: Deauth Attack and WPA3 Downgrade Attack. Also get a capture of tweaked settings with iperf on iPhone and Laptop.
 
 As well as making a demo video/slide deck of my findings, Unifi Network Controller, OpenWrt Controller, and Overview/Explanation of my Capstone, the main differences between Wifi 4, 5, and 6. The security implementations (I.e WPA2/3, Protected Management Frames (PMF), other Encryption Methods, and etc.) As well as a final point on what I think about Wifi overall? Which is the best standard? What are some of the benefits over others? What are some of the disadvantages? Why should I care about the different Wifi Standards? All of these will be mentioned/presented in the final presentation for Capstone.
