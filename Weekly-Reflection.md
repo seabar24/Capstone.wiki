@@ -153,10 +153,14 @@ Thoughts for Next Week: Continue with OpenWrt installation and optimizing Access
 
 ## Week 13
 
-Summary:
+Summary: For this week, I was able to get OpenWrt working on my Wifi 5 AP. There was a lot of stress as one of the days I thought I completely broke my AP. But I was able to get it working and have it broadcasting its wifi signals. As for Baselining IoT Devices, I attempted to run iperf using the client IPs assigned to them in the Unifi Controller, but it would seem that I need iperf on the devices. So I tried gaining access to them via exploits and was able to get a package for iperf onto one of them. Though after this point I could not get it unzipped to start running iperf.
 
-Issues:
+Issues: As mentioned previously, I attempted to gain access to one of the devices with success. But I was unable to actually unzip the iperf file in order to start running iperf. The other device I was unable to actually exploit and gain access to in time. 
+	
+Another issue is that while already stated that I could not get OpenWrt working for Wifi 6, it would appear that I might not be able to get Wifi 4 working as it would require a second Ethernet connection in order to directly connect it from the LAN Connection to the Laptop. Though there might be a way to have it directly connected to my Laptop while my Laptop is using a second Ethernet connection to connect to the same LAN. 
 
-Skills Acquired:
+Skills Acquired: Exploitation research/methods into IoT Devices. OpenWrt installation and setup. 
 
-Thoughts for Next Week:
+Thoughts for Next Week: Going to focus this last week before presentation on finishing OpenWrt and Downgrade Attack for WPA3 as I think those are achievable. Though IoT baselining/tweaking may take a back seat. I will also need live recordings of: Deauth Attack and WPA3 Downgrade Attack. 
+
+As well as making a demo video/slide deck of my findings, Unifi Network Controller, OpenWrt Controller, and Overview/Explanation of my Capstone, the main differences between Wifi 4, 5, and 6. The security implementations (I.e WPA2/3, Protected Management Frames (PMF), other Encryption Methods, and etc.) As well as a final point on what I think about Wifi overall? Which is the best standard? What are some of the benefits over others? What are some of the disadvantages? Why should I care about the different Wifi Standards? All of these will be mentioned/presented in the final presentation for Capstone.
