@@ -1,8 +1,11 @@
 # De-authentication Hack of WPA 2
 
-Here is a quick, silent tutorial of doing a Deauthentication Attack using the Kali Linux Tool [aircrack]():
+Here is a quick, silent tutorial of doing a Deauthentication Attack using the Kali Linux Tool [aircrack](https://www.kali.org/tools/aircrack-ng/):
 
 [Deauthenticaion Attack](https://drive.google.com/file/d/1Ff_98pmGKkZ8y2ZYLbvsQN5I0U5tFbtv/view?usp=sharing)
+
+### Pr-requisites
+Make sure to have a [Wifi Adapter](https://www.amazon.com/dp/B0C3GY285L?psc=1&ref=ppx_yo2ov_dt_b_product_details) similar to this. This will be used to have two interfaces, one for monitoring and one for staying connected to the Network.
 
 ## Commands
 
