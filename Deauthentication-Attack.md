@@ -18,3 +18,7 @@ Here is a quick, silent tutorial of doing a Deauthentication Attack using the Ka
 
 ## Results of WPA2 Attack
 
+![image](https://github.com/seabar24/Capstone/assets/71162295/90140511-b4ba-4ede-85cc-116701588bda)
+
+This will keep on occurring while the Attack is persistent on WPA2. If the encryption is WPA3 or the Wifi has Protected Management Frames (PMF), the Attack will not succeed and the device will stay connected.
+
