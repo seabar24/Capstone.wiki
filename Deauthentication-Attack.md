@@ -1,0 +1,20 @@
+# De-authentication Hack of WPA 2
+
+Here is a quick, silent tutorial of doing a Deauthentication Attack using the Kali Linux Tool [aircrack]():
+
+[Deauthenticaion Attack](https://drive.google.com/file/d/1Ff_98pmGKkZ8y2ZYLbvsQN5I0U5tFbtv/view?usp=sharing)
+
+## Commands
+
+- `airmon-ng check kill` - Will kill all the processes that may impede on aircrack doing it's job. (I.e NetworkManager, wpa_supplicant, and etc.)
+- `airmon-ng start wlan0` - Will change the interface from `Managed` to `Monitor` mode so that the SSID to Client traffic is picked up and monitored.
+- `airodump-ng wlan0` - Will start dumping the traffic on the `wlan0` interface.
+   - `--band | -b <abg>` - Filters for the Network bandwidth. `a` being for 5 GHz. `b/g` being for 2.4 GHz.
+   - `--channel | -c <#>` - Filters for the Network Channel to use.
+   - `d` - Sets the Destination Address.
+- `aireplay-ng` - Generates frames for use in different aircrack plays such as De-authentication
+  - `0 <#>` - De-authentication Attack for a certain number of frames. Set #=0 to have it be recursive.
+  - `a` - Sets the MAC Address of the SSID.
+
+## Results of WPA2 Attack
+
