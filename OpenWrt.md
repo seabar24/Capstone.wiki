@@ -26,10 +26,48 @@ Save and then make sure to Save & Apply afterwards for changes to take effect!!!
 
 
 ## Features/Settings
+### Overview Page
+This shows a main overview of devices/networks configured on the OpenWrt Service.
+
+This shows the main Network Device's CPU, Memory, and Storage Utilization.
+
+![image](https://github.com/seabar24/Capstone/assets/71162295/8557bd39-de5d-4d7b-ad90-cda4ecf74157)
+
+Next is the Networks and Active DHCP Leases. This is where the Networks that are configured Wired and DHCP Addresses are shown on the Network.
+
+![image](https://github.com/seabar24/Capstone/assets/71162295/5407029e-619f-4a44-9333-27e7190ca0cd)
+
+Wireless shows any active Wireless Networks/Connections being made.
+
+![image](https://github.com/seabar24/Capstone/assets/71162295/70d7658d-841f-473b-9746-58038bf19357)
+
 ### Administration Page
+This sets the router's password, SSH Access, and SSH Keys.
+![image](https://github.com/seabar24/Capstone/assets/71162295/014c6e5e-a500-4bd7-9b0a-9f3648914ae4)
+
+### Interface Page
+This let's you configure different interfaces that the OpenWrt Server will detect. Similar to a virtual network controller/switch from VMWare. You can set different network addresses and where the Interfaces are coming/going.
+
+![image](https://github.com/seabar24/Capstone/assets/71162295/bbfd69ea-3832-4ba5-8a14-e88d56ee8ccb)
+
+### Wireless Page
+This is the main page I used for configuring the APs on the OpenWrt server. This allowed for some interesting settings that I don't recall on the Unifi network controller such as randomly generating MAC Addresses, MAC Address Filtering, forcing network channel wavelengths, 802.11w customization, and defense against EAPOL-Key Reinstallation Attacks as an option. There was also a lot more options to Encryption methods compared to Unifi Network Controller.
+
+![image](https://github.com/seabar24/Capstone/assets/71162295/41177053-05ff-4174-bd9d-45ac415ed795)
+
+![image](https://github.com/seabar24/Capstone/assets/71162295/b0460f26-4132-4824-aa59-42ec713fa0ca)
+
+![image](https://github.com/seabar24/Capstone/assets/71162295/d4d2d8b7-886a-42b5-8204-89d8d09f0966)
+
+![image](https://github.com/seabar24/Capstone/assets/71162295/a69dba2b-c217-48d7-b23f-4b555843e5f5)
+
+![image](https://github.com/seabar24/Capstone/assets/71162295/663db8f4-9e22-4ad4-b8f0-6024560aea89)
 
 
 ## Failings
+The main failings I've had with OpenWrt is network/wireless configuration. I attempted to use OpenWrt on the Unifi UAP-LR I had with Wifi 4, but since the AP only had one Ethernet Port, this caused some issues. While I successfully installed OpenWrt on the device and could connect to it via the Laptop to manage it in the luci page, I couldn't actually connect out to the Internet when it was connected via Wifi. I tried remediating this by connect to the internal.leahycenter network via LAN on my Laptop, though it required a lot of setup/configuration and I was unsuccessful in getting it out to the Internet. Though I may come back to this sometime to fix it and get it out to the Internet for Wifi 4.
+
+There is also the previously stated Wifi 6, which the chipset on the Unifi U6 Pro AP is not supported by OpenWrt. This meant that I had to find another way to Optimize the Wifi Connections. Though I was unsuccessful in finding a suitable Wifi Optimization software/OS in time.
 
 ## Compare/Contrast Unifi Network Controller & OpenWrt
 ### Compare
