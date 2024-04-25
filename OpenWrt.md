@@ -1,8 +1,7 @@
 ## Pre-Setup
-Excellent guide to "flashing" Access Point to get OpenWrt Installed and Configured: https://openwrt.org/toh/ubiquiti/unifiac#non-invasive_method_using_dd.
+Excellent guide to "flashing" Access Point to get OpenWrt Installed and Configured: https://openwrt.org/toh/ubiquiti/unifiac#non-invasive_method_using_dd. - This is for the Unifi AP AC Pro.
 
 This will cause the AP to no longer be on the Unifi Network Controller and not have an associated IP Address to the same network! - (This was prior to reconnecting it a few days later and having it be on the internal.leahycenter network again).
-
 ## Setup/Configuration
 Connected Laptop using Ethernet, used spare Amazon Basic USB to Ethernet Adapter and connected the Laptop and Access Point Directly. Then had the Access point connected to the PoE Injector and set on the same LAN as the Laptop.
 
@@ -27,6 +26,7 @@ Save and then make sure to Save & Apply afterwards for changes to take effect!!!
 
 
 ## Features/Settings
+### Administration Page
 
 
 ## Failings
